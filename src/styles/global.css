@@ -18,6 +18,8 @@
   --focus: #9c3c0d;
   --tag-primary-fg: #145a32;
   --tag-primary-bg: #e3f4ea;
+  --tag-fast-fg: #1a1600;
+  --tag-fast-bg: #ffe600;
   --tag-prerelease-fg: #9b1c1c;
   --tag-prerelease-bg: #fde8e8;
   --color-deep: var(--bg);
@@ -733,6 +735,10 @@ input {
 .tag-primary {
   color: var(--tag-primary-fg);
   background: var(--tag-primary-bg);
+}
+.tag-fast {
+  color: var(--tag-fast-fg);
+  background: var(--tag-fast-bg);
 }
 .tag-prerelease {
   color: var(--tag-prerelease-fg);

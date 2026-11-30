@@ -346,7 +346,9 @@ test('Get Started orders Native, Docker, Desktop and Android with status tags', 
   await expect(page.locator('.install-option').nth(0).locator('.tag.tag-primary')).toHaveText(
     'PRIMARY METHOD',
   );
-  await expect(page.locator('.install-option').nth(1).locator('.tag')).toHaveCount(0);
+  await expect(page.locator('.install-option').nth(1).locator('.tag.tag-fast')).toHaveText(
+    'FASTEST DEPLOY',
+  );
   await expect(page.locator('.install-option').nth(2).locator('.tag.tag-prerelease')).toHaveText(
     'BETA',
   );

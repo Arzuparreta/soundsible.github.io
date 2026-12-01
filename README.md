@@ -34,9 +34,13 @@ Chromium's operating-system dependencies.
 
 ## Content and release provenance
 
-- `content/upstream/` is a reproducible snapshot from a published stable release,
-  including its original Markdown, screenshots, commit and file hashes. It is
-  imported, never edited as an independent English documentation source.
+- `content/upstream/` is a reproducible snapshot of the published Soundsible
+  sources: the user guides and their images from the latest stable release, and
+  the showcase pictures (`docs/images/screenshots/`, the README compositions and
+  the social card) from Soundsible's `main`, so a retaken screenshot appears
+  without waiting for a release. `SOURCE_TAG` pins both to that tag. The
+  snapshot records each file's commit and hash. It is imported, never edited as
+  an independent English documentation source.
 - `scripts/catalog.mjs` defines public reading order, routes and localized labels.
   Working plans and internal contracts are intentionally excluded. Newly published
   public Markdown guides appear under More guides until curated labels are added.
